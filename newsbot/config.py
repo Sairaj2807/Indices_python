@@ -20,23 +20,29 @@ DEEPSEEK_MODEL = "deepseek-reasoner"
 DEEPSEEK_URL = f"{DEEPSEEK_BASE_URL}/v1/chat/completions"
 
 # Telegram config (hardcoded)
-TELEGRAM_TOKEN = "7656058871:AAHeUONJQFHUAXPKSViz2OYJSjQeb5qc9So"
-UNBIASED_GROUP_ID = -1003014580565
-BIASED_GROUP_ID = -1002600232801
+TELEGRAM_TOKEN = "8390881697:AAGk81gPyxRKOJInhLMRPjTT45ygK1YPpqA"
+UNBIASED_GROUP_ID = -1003082308215
+BIASED_GROUP_ID = -1002519061327
 
 # Asset topics mapping
 ASSET_TOPICS = {
-    "CHF": 83,
-    "AUD": 84,
-    "CAD": 85,
-    "NZD": 86,
-    "EUR": 3,
-    "GBP": 4,
-    "DXY": 2,
-    "JYP": 1066,
+    "A50": 93,
+    "HANGSENG": 86,
+    "DOW_NAS": 88,
+    "FTSE": 94,
+    "SWISS20": 101,
+    "IBEX35": 100,
+    "CAC40": 99,
+    "AEX25": 98,
+    "DAX30": 95,
+    "NIKKEI225": 96,
+    "EUROSTOXX50": 97,
+    "ASX":108,
+    "DXY": 500,
+    
 }
 
 # Target assets
 TARGET_ASSETS = [
-    "CHF", "AUD", "CAD", "NZD", "EUR", "GBP", "DXY", "JYP",
+    "A50", "HANGSENG", "DOW_NAS", "FTSE", "SWISS20", "IBEX35", "CAC40", "AEX25","DAX30", "NIKKEI225", "EUROSTOXX50", "ASX", "DXY"
 ]
